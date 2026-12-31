@@ -1,5 +1,5 @@
 # THE POWER OF MACHIAVELLIANISM
-
+![Book Cover](book-cover.jpg)
 ### The Psychology of Power, Strategy, Influence and Human Nature
 
 **Author:** N. R. CHARAN NAIK
